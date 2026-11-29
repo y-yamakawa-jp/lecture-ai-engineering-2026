@@ -4,11 +4,11 @@
 
 <!-- [tool call] の行は、表示された行をそのまま貼り付けてください。終わらなかった STEP は、空欄のままでかまいません。 -->
 
-- STEP 1 のツールの名前：
-- STEP 2 の [tool call]：
-- STEP 3 の [tool call]：
-- STEP 4 の [tool call]：
-- 気づき・疑問：
+- STEP 1 のツールの名前：[glossary_search_glossary]
+- STEP 2 の [tool call]：glossary_search_glossary({'query': '3レベル'})
+- STEP 3 の [tool call]：fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
+- STEP 4 の [tool call]：aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要'})
+- 気づき・疑問：MCPは簡単に導入できることが分かった。一方で外部で公開されているMCPサーバーは無料でのアクセス・利用ができる場合どのようなメリットがあって公開されているのかが気になった。さらに、MCPサーバーで処理をしている間はtokenの消費がないと思うが、外部での処理を積極的に使用することでtokenの節約になるのかどうか疑問に思った。
 
 ## 宿題
 
